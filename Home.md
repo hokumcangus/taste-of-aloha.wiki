@@ -29,7 +29,5 @@ taste-of-aloha/
   infra/
     docker-compose.yml    # Local dev orchestration
     k8s/                  # Kubernetes manifests (future scaling)
-  tsconfig.app.json       # TypeScript config for apps
-  tsconfig.base.json      # Base TypeScript config
   package.json            # Root-level dependencies (lint, prettier, husky)
   README.md
