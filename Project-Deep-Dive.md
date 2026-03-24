@@ -1,5 +1,3 @@
-# 🏛️ Project Deep Dive
-
 This document serves as the technical source of truth for the **Taste of Aloha** architecture, database design, and API surface.
 
 ## 🛠 System Architecture
@@ -8,7 +6,6 @@ The project is built as a **Full-Stack Monorepo** using npm workspaces.
 ### Data Flow
 Information moves through the system in a unidirectional flow to ensure state consistency:
 `Prisma Schema` → `Database Seed` → `Express API Routes` → `Frontend Hooks/Services`
-
 
 
 ## 🗄 Database & Persistence
