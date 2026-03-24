@@ -1,4 +1,28 @@
-# Learning Guide: Building Taste of Aloha
+🎓 Learning Journey: Taste of Aloha
+"It's not about knowing everything—it's about knowing how to figure things out."
+
+This project serves as an educational milestone in mastering the complexities of modern full-stack development, transitioning from a fragmented initial state to a professional, scalable monorepo.
+
+🧠 Key Architectural Pillars
+During this sprint, I focused on three major concepts that define high-level engineering:
+
+Monorepo Management: Learning to orchestrate multiple applications (apps/web and apps/backend) within a single repository to ensure shared configurations and unified deployments.
+
+Schema Evolution: Navigating the "real-world" process of database refactoring. Moving from separate Snack and Menu models to a unified MenuItem system taught me how to build more flexible, category-based API controllers.
+
+State Persistence: Bridging the gap between a PostgreSQL database and a React frontend to handle complex logic, such as a persistent Shopping Cart.
+
+📈 Project Evolution & Refactoring
+To improve the "Signal-to-Noise" ratio of the codebase, I performed the following high-impact refactors:
+
+Doc Consolidation: Offloaded long-form guides to this Wiki to reduce repository bloat.
+
+Standardization: Unified API naming conventions (e.g., standardizing on menuItem instead of snack) to improve code readability.
+
+Developer Experience (DX): Implemented a [Docker-based "Quick Start" workflow](https://www.google.com/search?q=https://github.com/hokumcangus/taste-of-aloha/compare/feat/sprint-2-shopping-cart%3Fexpand%3D1%23diff-b9cfc7f2cdf78a7f4b91a753d10865a2) to lower the barrier for contributors.
+
+🛠 Decision Log: Why the Wiki?
+I chose to move long-form documentation here to keep [Pull Requests](https://github.com/hokumcangus/taste-of-aloha/compare/feat/sprint-2-shopping-cart?expand=1) strictly focused on code changes. A lean repo allows reviewers to focus on logic and quality, while this Wiki provides the "Big Picture" context.# Learning Guide: Building Taste of Aloha
 
 This guide walks you through the development journey of Taste of Aloha, explaining what was done, why it matters, and how to continue building the application. Use this as both a reference and a roadmap for your learning.
 
