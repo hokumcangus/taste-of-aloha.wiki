@@ -31,3 +31,32 @@ taste-of-aloha/
     k8s/                  # Kubernetes manifests (future scaling)
   package.json            # Root-level dependencies (lint, prettier, husky)
   README.md
+
+📖 Documentation & Guides
+Use these links to navigate our technical guides and project history:
+
+🛠 Development Essentials
+[[Quick Reference Commands]] - Daily terminal commands for dev/test.
+
+[[API Reference]] - Detailed backend endpoint documentation.
+
+[[Testing Guide]] - How to run and write Vitest and Jest suites.
+
+[[Troubleshooting Guide]] - Solutions for common setup and Docker issues.
+
+🏗 Architecture & Data
+[[Project Deep Dive]] - Technical architecture and database evolution.
+
+[[Database & Menu Management]] - Instructions for populating the menu.
+
+[[Frontend & Logic Flow]] - Tracking data from the UI to the Database.
+
+🎓 Growth & History
+[[Learning Journey]] - Developer growth log and architectural decision records.
+
+⚡ Quick Connectivity Check
+Run this in PowerShell to ensure your local environment is active:
+
+PowerShell
+# Verify Backend Health (Expected: 200)
+(Invoke-WebRequest -Uri "http://localhost:3000/health" -UseBasicParsing).StatusCode
